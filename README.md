@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-OUGM920715MSLSLR05
+OUGM920715MSLSLR05
